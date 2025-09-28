@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+
+  --color-Blue200: #cee3e9ff;
+  --color-Green300: #52ffa8ff;
+  --color-Blue600: #4e5d73ff;
+  --color-Blue900: #323a49ff;
+  --color-Blue950: #1f2632ff;
+
+  /* fonts*/
+
+  --font-display: "Manrope", sans-serif;
+}
